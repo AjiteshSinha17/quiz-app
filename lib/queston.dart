@@ -25,10 +25,11 @@ void answerQuestion(String selectedAnswers){
 
   widget.onSelectedAnswers(selectedAnswers);
 
-  setState(() {
-      questionindex ++ ;
-      
-  });
+  if (questionindex + 1 < questions.length) {
+    setState(() {
+      questionindex++;
+    });
+  }
 }
 
 @override
