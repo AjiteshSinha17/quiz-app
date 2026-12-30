@@ -40,11 +40,11 @@ These are recommended local checks, not a claim that the current revision passes
 
 ## Known limitations
 
-Source inspection reveals that the restart button references its callback without invoking it. The parent restart method also does not clear the previous selections. Both need correction before repeat quiz attempts can be considered reliable. These observations have not been verified through a runtime test.
+Restart now invokes the parent callback and clears the previous selections. The question index also stays in range when the final answer is submitted. These fixes still need verification on a Flutter emulator or physical device.
 
 ## Manual verification checklist
 
 - Start a quiz and confirm that each selection advances to the next question.
 - Complete all six questions and compare the displayed score with the answer summary.
-- After a restart fix, verify that a second attempt starts with no retained answers.
+- Tap Restart Quiz and verify that a second attempt starts with no retained answers.
 - Check the question and summary layouts on a small screen.
