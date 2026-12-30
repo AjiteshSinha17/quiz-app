@@ -46,9 +46,7 @@ class ResultScreen extends StatelessWidget {
             QuestionSummary(summmaryData: getSummaryData()),
             const SizedBox(height: 31),
             TextButton(
-                onPressed: () {
-                  againQuiz;
-                },
+                onPressed: againQuiz,
                 child: const Text('Restart Quiz!')),
           ],
         ),
