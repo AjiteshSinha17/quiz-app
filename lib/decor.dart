@@ -40,6 +40,7 @@ void chooseAnswer(String answer){
 }
  void again (){
   setState(() {
+    selectedAnswers.clear();
     activescreen = "question-screen" ;
   } );
  }
